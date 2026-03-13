@@ -1,7 +1,7 @@
 # 🏯 Bienvenido a DevDojo Academy 🏯
 
 <p align="center">
-  <img src="./profile/banner-dojo.png" alt="DevDojo Academy Banner" width="100%">
+  <img src="./banner-dojo.png" alt="DevDojo Academy Banner" width="100%">
 </p>
 
 ### *"Donde el código se forja con honor y los bugs se enfrentan con valentía"*
