@@ -36,7 +36,7 @@ Para mantener la armonía en nuestra comunidad, todo estudiante debe jurar:
 ---
 
 ## 📈 Estadísticas del Templo
-![Stats de GitHub](https://github-readme-stats.vercel.app/api?username=[NOMBRE_DE_TU_ORGANIZACION]&show_icons=true&theme=tokyonight)
+![Stats de GitHub](https://github-readme-stats.vercel.app/api?username=DevDojoAcademy&show_icons=true&theme=tokyonight)
 
 ---
 
